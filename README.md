@@ -11,6 +11,12 @@ A Python application that compares competitor prices on BUYMA and prepares contr
 - Stores one summary row per execution and one detail row per product, linked by a readable daily sequence ID
 - Provides a scheduler and Windows executable builds
 
+## Workflow
+
+![BUYMA Price Manager workflow](docs/diagrams/price-manager-workflow.svg)
+
+The application is preview-first: it calculates the candidate price and checks the maximum permitted change before the user confirms a single or bulk update. Execution summary and per-product details are written to the configured Google Sheets history.
+
 ## How pricing is controlled
 
 The price rules are configured in config.yaml:
