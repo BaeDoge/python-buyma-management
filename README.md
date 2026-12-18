@@ -31,6 +31,12 @@ The price rules are configured in config.yaml:
 
 The interactive workflow starts with a preview. Actual updates require confirmation. Time-sale products are handled according to the configured option.
 
+The example configuration identifies the BestShip seller by seller ID and name. The collector checks the seller ID first and uses the seller name as a fallback when the ID is unavailable. A single-product test searches for the requested product ID and stops if the product is missing or does not belong to the configured seller.
+
+Before an actual update, the application retrieves the latest seller-side product data and validates required Product API fields, the product ID, listing status, price, images, shipping details, options, and variants. It does not invent missing fields. The default configuration excludes time-sale listings; displayed-price differences are checked against the seller-side price before an update is considered.
+
+A successful HTTP 201 response with a request_uid means the Product API accepted the request. BUYMA processes the update asynchronously, so this response does not prove that the final price has appeared on the listing. The execution report records the request information for follow-up verification.
+
 ## Requirements
 
 - Windows
