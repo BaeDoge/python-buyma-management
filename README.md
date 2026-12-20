@@ -56,7 +56,7 @@ Execution history and result report
 
 ## Development Setup
 
-The repository contains an example configuration and automated tests. Account-specific setup, authentication material, and live-operation instructions are intentionally excluded from this public overview.
+Account-specific configuration templates, authentication material, and live-operation instructions are intentionally excluded from this public repository. Automated tests are included.
 
 Install dependencies:
 
