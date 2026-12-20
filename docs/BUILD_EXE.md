@@ -33,7 +33,7 @@ The generated application package is written to the build output directory.
 
 ## Configuration and Sensitive Data
 
-The public repository contains only example configuration. Account-specific settings, authentication material, populated configuration files, and private operational data must be supplied separately in an approved environment. They must not be embedded in an executable distributed publicly or committed to source control.
+The public repository intentionally omits account-specific configuration templates. Required settings and authentication material must be supplied separately in an approved private environment. They must not be embedded in an executable distributed publicly or committed to source control.
 
 ## Validation
 
