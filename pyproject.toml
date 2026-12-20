@@ -1,7 +1,7 @@
 [project]
 name = "buyma-price-competitor"
 version = "1.0.0"
-description = "BUYMA price competition automation using public product pages and Personal Shopper API"
+description = "Python-based product price comparison and controlled change workflow"
 requires-python = ">=3.11"
 dependencies = [
     "gspread>=6.2.1",
